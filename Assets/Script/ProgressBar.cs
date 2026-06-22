@@ -30,7 +30,6 @@ public class ProgressBar : MonoBehaviour
         {
             isHolding = true;
             holdTimer = 0f;
-
             currentValue = 0f;
             goingUp = true;
         }
@@ -38,9 +37,7 @@ public class ProgressBar : MonoBehaviour
         if (Input.GetMouseButtonUp(0))
         {
             isHolding = false;
-
             Debug.Log("Final Value : " + currentValue);
-
             currentValue = 0f;
             holdTimer = 0f;
             goingUp = true;
@@ -49,18 +46,15 @@ public class ProgressBar : MonoBehaviour
 
     void HandleCharge()
     {
-        if (!isHolding)
-            return;
+        if (!isHolding) return;
 
         holdTimer += Time.deltaTime;
 
-        if (holdTimer < holdDelay)
-            return;
+        if (holdTimer < holdDelay) return;
 
         if (goingUp)
         {
             currentValue += chargeSpeed * Time.deltaTime;
-
             if (currentValue >= maxValue)
             {
                 currentValue = maxValue;
@@ -70,7 +64,6 @@ public class ProgressBar : MonoBehaviour
         else
         {
             currentValue -= chargeSpeed * Time.deltaTime;
-
             if (currentValue <= 0f)
             {
                 currentValue = 0f;
@@ -81,8 +74,7 @@ public class ProgressBar : MonoBehaviour
 
     void UpdateBar()
     {
-        float percent =
-            Mathf.Clamp01(currentValue / maxValue);
+        float percent = Mathf.Clamp01(currentValue / maxValue);
 
         Vector3 scale = fill.localScale;
         scale.x = percent;

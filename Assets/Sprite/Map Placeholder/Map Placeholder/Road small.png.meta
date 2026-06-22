@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 95077627a35b9d94e9db995ede6adc28
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6406080055698081983
+    second: Road small_0
+  - first:
+      213: 8737353640635040191
+    second: Road small_1
+  - first:
+      213: 3578952445883177352
+    second: Road small_2
+  - first:
+      213: 3236631053886504936
+    second: Road small_3
+  - first:
+      213: 775299348988306581
+    second: Road small_4
+  - first:
+      213: 957452530708255160
+    second: Road small_5
+  - first:
+      213: 7251777275659916825
+    second: Road small_6
+  - first:
+      213: -8919428978911310328
+    second: Road small_7
+  - first:
+      213: 5059933213410501943
+    second: Road small_8
+  - first:
+      213: 5289125720365338861
+    second: Road small_9
+  - first:
+      213: -1937213782969675350
+    second: Road small_10
+  - first:
+      213: -2671118161736823270
+    second: Road small_11
+  - first:
+      213: 8108245044751201750
+    second: Road small_12
+  - first:
+      213: 1981684739380324652
+    second: Road small_13
+  - first:
+      213: 1243502323987790653
+    second: Road small_14
+  - first:
+      213: 3968564499278974312
+    second: Road small_15
+  - first:
+      213: -5352743454244724629
+    second: Road small_16
+  - first:
+      213: 4562648706016550811
+    second: Road small_17
+  - first:
+      213: 8147785142020218931
+    second: Road small_18
+  - first:
+      213: -8443611219112403325
+    second: Road small_19
+  - first:
+      213: -5207951164999742829
+    second: Road small_20
+  - first:
+      213: 1328190698639945959
+    second: Road small_21
+  - first:
+      213: -1303502306475546036
+    second: Road small_22
+  - first:
+      213: -6191862855940300259
+    second: Road small_23
+  - first:
+      213: 5977503424827270990
+    second: Road small_24
+  - first:
+      213: 6936776312870245217
+    second: Road small_25
+  - first:
+      213: 7854901042721843892
+    second: Road small_26
+  - first:
+      213: -8107451133309035366
+    second: Road small_27
+  - first:
+      213: 5877221481337769226
+    second: Road small_28
+  - first:
+      213: 5437471697981571372
+    second: Road small_29
+  - first:
+      213: -8727613281094126524
+    second: Road small_30
+  - first:
+      213: 4980663088272441618
+    second: Road small_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Road small_0
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 313
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8499aaed7f6e850800000000000000
+      internalID: 6406080055698081983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_1
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 284
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1840bf7d0514970800000000000000
+      internalID: 8737353640635040191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 889d1e4994efaa130800000000000000
+      internalID: 3578952445883177352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_3
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 243
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef37eb8bc2daec20800000000000000
+      internalID: 3236631053886504936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_4
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 255
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5942a0376aa62ca00800000000000000
+      internalID: 775299348988306581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_5
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 251
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b11a2ef00e894d00800000000000000
+      internalID: 957452530708255160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_6
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 260
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91695f9b20d73a460800000000000000
+      internalID: 7251777275659916825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_7
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 228
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e8aa0d992d73480800000000000000
+      internalID: -8919428978911310328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_8
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 211
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735a88ce27e783640800000000000000
+      internalID: 5059933213410501943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_9
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 228
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de012c6d1dfb66940800000000000000
+      internalID: 5289125720365338861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_10
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 227
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa11a140452ad15e0800000000000000
+      internalID: -1937213782969675350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_11
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 197
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e05902f284eead0800000000000000
+      internalID: -2671118161736823270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 195
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5773ca8e5468070800000000000000
+      internalID: 8108245044751201750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_13
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 203
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c29a39365cb508b10800000000000000
+      internalID: 1981684739380324652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_14
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 184
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b3aaa76cec14110800000000000000
+      internalID: 1243502323987790653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_15
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 182
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86dcfbfb26c231730800000000000000
+      internalID: 3968564499278974312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_16
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 188
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6022fb303c37b5b0800000000000000
+      internalID: -5352743454244724629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_17
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 166
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f130df2d8c15f30800000000000000
+      internalID: 4562648706016550811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_18
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 125
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3302258fa6fb21170800000000000000
+      internalID: 8147785142020218931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_19
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 105
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e5d47155442da80800000000000000
+      internalID: -8443611219112403325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_20
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 97
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39acb922204a9b7b0800000000000000
+      internalID: -5207951164999742829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_21
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 97
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e07962476eae6210800000000000000
+      internalID: 1328190698639945959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_22
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 89
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a6f9afe8709ede0800000000000000
+      internalID: -1303502306475546036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_23
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 65
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d122eb5d985121aa0800000000000000
+      internalID: -6191862855940300259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_24
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 76
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47a288d1bb54f250800000000000000
+      internalID: 5977503424827270990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_25
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 58
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16399fecd41644060800000000000000
+      internalID: 6936776312870245217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_26
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 49
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bae74d91e6320d60800000000000000
+      internalID: 7854901042721843892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_27
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 61
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cd64d362c8c7f80800000000000000
+      internalID: -8107451133309035366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_28
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 31
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0dce656cc5109150800000000000000
+      internalID: 5877221481337769226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_29
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 33
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c218e6a43b7c57b40800000000000000
+      internalID: 5437471697981571372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_30
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 13
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 444376336f941e680800000000000000
+      internalID: -8727613281094126524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Road small_31
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211016aa0bede1540800000000000000
+      internalID: 4980663088272441618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Road small_0: 6406080055698081983
+      Road small_1: 8737353640635040191
+      Road small_10: -1937213782969675350
+      Road small_11: -2671118161736823270
+      Road small_12: 8108245044751201750
+      Road small_13: 1981684739380324652
+      Road small_14: 1243502323987790653
+      Road small_15: 3968564499278974312
+      Road small_16: -5352743454244724629
+      Road small_17: 4562648706016550811
+      Road small_18: 8147785142020218931
+      Road small_19: -8443611219112403325
+      Road small_2: 3578952445883177352
+      Road small_20: -5207951164999742829
+      Road small_21: 1328190698639945959
+      Road small_22: -1303502306475546036
+      Road small_23: -6191862855940300259
+      Road small_24: 5977503424827270990
+      Road small_25: 6936776312870245217
+      Road small_26: 7854901042721843892
+      Road small_27: -8107451133309035366
+      Road small_28: 5877221481337769226
+      Road small_29: 5437471697981571372
+      Road small_3: 3236631053886504936
+      Road small_30: -8727613281094126524
+      Road small_31: 4980663088272441618
+      Road small_4: 775299348988306581
+      Road small_5: 957452530708255160
+      Road small_6: 7251777275659916825
+      Road small_7: -8919428978911310328
+      Road small_8: 5059933213410501943
+      Road small_9: 5289125720365338861
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: bc9a8a33a4084f7468e2d450648fec93
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3295811046961746148
+    second: Map Center_0
+  - first:
+      213: 5812731986002630619
+    second: Map Center_1
+  - first:
+      213: 4962211572334411434
+    second: Map Center_2
+  - first:
+      213: -4652858076448913326
+    second: Map Center_3
+  - first:
+      213: 3921117804449146044
+    second: Map Center_4
+  - first:
+      213: 5662337409600743262
+    second: Map Center_5
+  - first:
+      213: 6266181537761022017
+    second: Map Center_6
+  - first:
+      213: -3750978009469485738
+    second: Map Center_7
+  - first:
+      213: 7765864617959508828
+    second: Map Center_8
+  - first:
+      213: -8280799514653502742
+    second: Map Center_9
+  - first:
+      213: -6791868458153710568
+    second: Map Center_10
+  - first:
+      213: -4960274691405197678
+    second: Map Center_11
+  - first:
+      213: -5827235088713209276
+    second: Map Center_12
+  - first:
+      213: -5632523871652446591
+    second: Map Center_13
+  - first:
+      213: 4609593612992825459
+    second: Map Center_14
+  - first:
+      213: -5201308368796785391
+    second: Map Center_15
+  - first:
+      213: -7909987483200156627
+    second: Map Center_16
+  - first:
+      213: -7041127723930545446
+    second: Map Center_17
+  - first:
+      213: 5299535098759023873
+    second: Map Center_18
+  - first:
+      213: 5931616285184553140
+    second: Map Center_19
+  - first:
+      213: 9192186042654554735
+    second: Map Center_20
+  - first:
+      213: 8442929149531339360
+    second: Map Center_21
+  - first:
+      213: -8584025685268821600
+    second: Map Center_22
+  - first:
+      213: 2052627249740750990
+    second: Map Center_23
+  - first:
+      213: 8682802907834500383
+    second: Map Center_24
+  - first:
+      213: -4093100457219257962
+    second: Map Center_25
+  - first:
+      213: 5466518241880781777
+    second: Map Center_26
+  - first:
+      213: 5034502518821390280
+    second: Map Center_27
+  - first:
+      213: -1084426265852346107
+    second: Map Center_28
+  - first:
+      213: -6396747378383294453
+    second: Map Center_29
+  - first:
+      213: 934115016779768786
+    second: Map Center_30
+  - first:
+      213: -7814923765367003051
+    second: Map Center_31
+  - first:
+      213: -6929346903393834603
+    second: Map Center_32
+  - first:
+      213: -868992493829894380
+    second: Map Center_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Map Center_0
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 313
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e096fc6fa21dbd20800000000000000
+      internalID: 3295811046961746148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_1
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 284
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7dc30b1f8faa050800000000000000
+      internalID: 5812731986002630619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 257
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae335552215dd440800000000000000
+      internalID: 4962211572334411434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_3
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 243
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25884fa3b3abd6fb0800000000000000
+      internalID: -4652858076448913326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_4
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 255
+        width: 12
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4a6a04edb9a6630800000000000000
+      internalID: 3921117804449146044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_5
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 251
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5768a9afd9a49e40800000000000000
+      internalID: 5662337409600743262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_6
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 260
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1405b50b8e2f5f650800000000000000
+      internalID: 6266181537761022017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_7
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 228
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65df449bf59d1fbc0800000000000000
+      internalID: -3750978009469485738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_8
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 211
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b404789b4e5cb60800000000000000
+      internalID: 7765864617959508828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_9
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 228
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae2d9d807b0b41d80800000000000000
+      internalID: -8280799514653502742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_10
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 227
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c61964f9f6eb1a0800000000000000
+      internalID: -6791868458153710568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_11
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 197
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ece66e270992bb0800000000000000
+      internalID: -4960274691405197678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_12
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 195
+        width: 22
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44aae829f80812fa0800000000000000
+      internalID: -5827235088713209276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_13
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 134
+        width: 125
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e7f31916145d1b0800000000000000
+      internalID: -5632523871652446591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_14
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 203
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378c855e7f098ff30800000000000000
+      internalID: 4609593612992825459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_15
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 184
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115e996a89d31d7b0800000000000000
+      internalID: -5201308368796785391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_16
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 188
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c811efa441a3290800000000000000
+      internalID: -7909987483200156627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_17
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 166
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad217fcf3a3e84e90800000000000000
+      internalID: -7041127723930545446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_18
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 125
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d0f3c181bbb8940800000000000000
+      internalID: 5299535098759023873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_19
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 127
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0f8569595515250800000000000000
+      internalID: 5931616285184553140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_20
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 131
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a7ab5e084319f70800000000000000
+      internalID: 9192186042654554735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_21
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 97
+        width: 8
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06a3b95345f4b2570800000000000000
+      internalID: 8442929149531339360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_22
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 105
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a909be8e1a6fd880800000000000000
+      internalID: -8584025685268821600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_23
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 97
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80a51dbb956c7c10800000000000000
+      internalID: 2052627249740750990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_24
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 65
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f154430cd338f7870800000000000000
+      internalID: 8682802907834500383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_25
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 89
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699057102d26237c0800000000000000
+      internalID: -4093100457219257962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_26
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 76
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d33f7dc069fcdb40800000000000000
+      internalID: 5466518241880781777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_27
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 49
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7882fed552ed540800000000000000
+      internalID: 5034502518821390280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_28
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 61
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50184c68e0853f0f0800000000000000
+      internalID: -1084426265852346107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_29
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 58
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b007d8996203a37a0800000000000000
+      internalID: -6396747378383294453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_30
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 31
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d3248a98a4a6fc00800000000000000
+      internalID: 934115016779768786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_31
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 33
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558aa8a9d30db8390800000000000000
+      internalID: -7814923765367003051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_32
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 13
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599e1c164b306df90800000000000000
+      internalID: -6929346903393834603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Map Center_33
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 0
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fc9c45ee7b0f3f0800000000000000
+      internalID: -868992493829894380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Map Center_0: 3295811046961746148
+      Map Center_1: 5812731986002630619
+      Map Center_10: -6791868458153710568
+      Map Center_11: -4960274691405197678
+      Map Center_12: -5827235088713209276
+      Map Center_13: -5632523871652446591
+      Map Center_14: 4609593612992825459
+      Map Center_15: -5201308368796785391
+      Map Center_16: -7909987483200156627
+      Map Center_17: -7041127723930545446
+      Map Center_18: 5299535098759023873
+      Map Center_19: 5931616285184553140
+      Map Center_2: 4962211572334411434
+      Map Center_20: 9192186042654554735
+      Map Center_21: 8442929149531339360
+      Map Center_22: -8584025685268821600
+      Map Center_23: 2052627249740750990
+      Map Center_24: 8682802907834500383
+      Map Center_25: -4093100457219257962
+      Map Center_26: 5466518241880781777
+      Map Center_27: 5034502518821390280
+      Map Center_28: -1084426265852346107
+      Map Center_29: -6396747378383294453
+      Map Center_3: -4652858076448913326
+      Map Center_30: 934115016779768786
+      Map Center_31: -7814923765367003051
+      Map Center_32: -6929346903393834603
+      Map Center_33: -868992493829894380
+      Map Center_4: 3921117804449146044
+      Map Center_5: 5662337409600743262
+      Map Center_6: 6266181537761022017
+      Map Center_7: -3750978009469485738
+      Map Center_8: 7765864617959508828
+      Map Center_9: -8280799514653502742
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
